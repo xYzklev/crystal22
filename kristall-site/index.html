@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кристалл — официальный сайт</title>
+
+  <style>
+  <!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Кристалл — стационарные соляные пещеры</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      min-height: 100vh;
+      margin: 0;
+      color: #f6f7fa;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(160deg, #8792a3, #3c4658 48%, #141a25);
+    }
+
+    .mountains {
+      position: fixed;
+      z-index: 0;
+      right: 0;
+      bottom: 0;
+      left: 0;
+      height: 65vh;
+      min-height: 400px;
+      pointer-events: none;
+    }
+
+    .mountains svg {
+      display: block;
+      width: 100%;
+      height: 100%;
+    }
+
+    header,
+    main,
+    footer {
+      position: relative;
+      z-index: 1;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      max-width: 1120px;
+      margin: 18px auto 0;
+      padding: 14px 20px;
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 16px;
+      background: rgba(16, 22, 32, 0.65);
+      backdrop-filter: blur(10px);
+    }
+
+    .logo {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    nav a,
+    .button {
+      display: inline-block;
+      padding: 11px 15px;
+      color: #fff;
+      font: inherit;
+      text-decoration: none;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 10px;
+      background: rgba(20, 24, 32, 0.5);
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+
+    nav a:hover,
+    .button:hover {
+      background: rgba(255, 255, 255, 0.16);
+      transform: translateY(-2px);
+    }
+
+    .hero {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 110px 20px 80px;
+      text-align: center;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      margin-bottom: 18px;
+      padding: 8px 13px;
+      color: #e7ebf1;
+      font-size: 12px;
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      border-radius: 999px;
+      background: rgba(20, 24, 32, 0.35);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(38px, 7vw, 68px);
+      line-height: 1.08;
+      text-shadow: 0 3px 18px rgba(0, 0, 0, 0.35);
+    }
+
+    h1 span {
+      color: #f5c451;
+    }
+
+    .hero-description {
+      max-width: 720px;
+      margin: 24px auto 30px;
+      color: #e5e8ee;
+      font-size: 18px;
+      line-height: 1.7;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.45);
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+
+    .button-main {
+      background: #a87b2c;
+    }
+
+    .button-main:hover {
+      background: #bd9040;
+    }
+
+    .advantages {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 20px 20px 100px;
+      text-align: center;
+    }
+
+    .advantages h2 {
+      margin-bottom: 32px;
+      font-size: clamp(28px, 4vw, 40px);
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      perspective: 1000px;
+    }
+
+    .card {
+      min-height: 210px;
+      padding: 26px 23px;
+      text-align: left;
+      border: 1px solid rgba(255, 255, 255, 0.24);
+      border-radius: 18px;
+      background: linear-gradient(
+        145deg,
+        rgba(255, 255, 255, 0.17),
+        rgba(18, 24, 35, 0.78)
+      );
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.25);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-7px) rotateX(2deg);
+      box-shadow: 0 26px 42px rgba(0, 0, 0, 0.35);
+    }
+
+    .card-number {
+      display: grid;
+      width: 42px;
+      height: 42px;
+      margin-bottom: 18px;
+      place-items: center;
+      color: #1c2430;
+      font-weight: bold;
+      border-radius: 13px;
+      background: #f5c451;
+    }
+
+    .card h3 {
+      margin: 0 0 12px;
+      font-size: 20px;
+    }
+
+    .card p {
+      margin: 0;
+      color: #d8dde6;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+
+    footer {
+      padding: 40px 20px 20px;
+      background: rgba(9, 13, 21, 0.92);
+      border-top: 1px solid rgba(255, 255, 255, 0.16);
+    }
+
+    .footer-columns {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 32px;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .footer-column h2 {
+      margin: 0 0 14px;
+      color: #f5c451;
+      font-size: 18px;
+    }
+
+    .footer-column p,
+    .footer-column a {
+      color: #d5dae3;
+      font-size: 14px;
+      line-height: 1.8;
+    }
+
+    .footer-column a:hover {
+      color: white;
+    }
+
+    .footer-button {
+      padding: 0;
+      color: #f5c451;
+      font: inherit;
+      text-align: left;
+      border: 0;
+      background: none;
+      cursor: pointer;
+    }
+
+    .footer-button:hover {
+      color: white;
+    }
+
+    .reveal-panel {
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.4s ease, opacity 0.3s ease, margin 0.3s ease;
+    }
+
+    .reveal-panel.open {
+      max-height: 1000px;
+      margin-top: 16px;
+      opacity: 1;
+    }
+
+    .contact-links a {
+      display: block;
+      margin: 5px 0;
+    }
+
+    .faq-panel {
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 22px;
+      border: 1px solid rgba(255, 255, 255, 0.17);
+      border-radius: 14px;
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .faq-panel details {
+      padding: 17px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .faq-panel details:last-child {
+      border-bottom: 0;
+    }
+
+    .faq-panel summary {
+      color: #fff;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    .faq-panel details p {
+      margin: 12px 0 0;
+      color: #d5dae3;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+
+    .copyright {
+      max-width: 1000px;
+      margin: 30px auto 0;
+      padding-top: 18px;
+      color: #aeb6c4;
+      font-size: 12px;
+      text-align: center;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+    }
+
+    @media (max-width: 700px) {
+      header {
+        align-items: flex-start;
+        flex-direction: column;
+        margin: 12px;
+      }
+
+      nav {
+        width: 100%;
+      }
+
+      nav a {
+        padding: 9px 10px;
+        font-size: 13px;
+      }
+
+      .hero {
+        padding-top: 80px;
+      }
+
+      .cards,
+      .footer-columns {
+        grid-template-columns: 1fr;
+      }
+
+      .card {
+        min-height: auto;
+      }
+
+      .mountains {
+        height: 50vh;
+        min-height: 320px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="mountains" aria-hidden="true">
+    <svg viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice">
+      <path
+        d="M0 390 L140 220 L205 290 L370 80 L520 270 L650 130
+           L810 320 L960 110 L1110 300 L1270 90 L1440 320
+           L1440 600 L0 600 Z"
+        fill="#cbd3df"
+        opacity="0.38"
+      />
+      <path
+        d="M0 440 L170 300 L280 390 L470 190 L620 390
+           L790 245 L950 410 L1130 205 L1300 390 L1440 300
+           L1440 600 L0 600 Z"
+        fill="#3b4658"
+      />
+      <path
+        d="M0 500 L170 370 L320 465 L500 310 L690 490
+           L880 330 L1050 480 L1230 340 L1440 470
+           L1440 600 L0 600 Z"
+        fill="#222b3a"
+      />
+      <path
+        d="M0 545 L220 445 L400 520 L620 400 L820 535
+           L1040 420 L1230 520 L1440 430
+           L1440 600 L0 600 Z"
+        fill="#111722"
+      />
+    </svg>
+  </div>
+
+  <header>
+    <a class="logo" href="#">КРИСТАЛЛ</a>
+
+    <nav aria-label="Навигация">
+      <a href="#advantages">О нас</a>
+      <a href="#contacts">Контакты</a>
+      <a href="#faq" id="faqNav">Вопросы и ответы</a>
+      <a href="#support" id="supportNav">Техподдержка</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow">Стационарные соляные пещеры</div>
+
+      <h1>Компания <span>«Кристалл»</span></h1>
+
+      <p class="hero-description">
+        Создаём стационарные соляные пещеры для дома, лечебных учреждений,
+        санаториев и детских садов.
+      </p>
+
+      <div class="hero-actions">
+        <a class="button button-main" href="mailto:company@example.com">
+          Обсудить проект
+        </a>
+        <a class="button" href="#contacts">
+          Контакты
+        </a>
+      </div>
+    </section>
+
+    <section class="advantages" id="advantages">
+      <h2>Наш подход</h2>
+
+      <div class="cards">
+        <article class="card">
+          <div class="card-number">01</div>
+          <h3>Индивидуальный подход</h3>
+          <p>Учитываем особенности помещения и ваши пожелания к проекту.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-number">02</div>
+          <h3>Оптимальный вариант</h3>
+          <p>Помогаем подобрать решение под задачу и условия объекта.</p>
+        </article>
+
+        <article class="card">
+          <div class="card-number">03</div>
+          <h3>Продуманное решение</h3>
+          <p>Внимательно прорабатываем проект и детали оформления.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-columns">
+
+      <section class="footer-column" id="contacts">
+        <h2>Контакты</h2>
+        <p>Email: <a href="mailto:companple.com">info-crystal22@yandex.ru </a> </p>
+      </section>
+
+      <section class="footer-column" id="faq">
+        <h2>
+          <button class="footer-button" id="faqButton" aria-expanded="false">
+            Вопросы и ответы ＋
+          </button>
+        </h2>
+
+        <div class="reveal-panel" id="faqPanel">
+          <div class="faq-panel">
+            <details>
+              <summary>Что такое стационарная соляная пещера?</summary>
+              <p>
+                Это специально оформленное помещение. Проект подбирается
+                с учётом назначения и особенностей объекта.
+              </p>
+            </details>
+
+            <details>
+              <summary>Для каких объектов вы создаёте проекты?</summary>
+              <p>
+                Для домов, санаториев, лечебных учреждений, детских садов
+                и других помещений.
+              </p>
+            </details>
+
+            <details>
+              <summary>Можно ли подобрать проект под моё помещение?</summary>
+              <p>
+                Да. При обсуждении проекта учитываются размеры, планировка
+                и ваши пожелания.
+              </p>
+            </details>
+
+            <details>
+              <summary>От чего зависит стоимость?</summary>
+              <p>
+                Стоимость зависит от помещения, выбранного решения и объёма
+                работ. Для предварительного обсуждения свяжитесь с нами.
+              </p>
+            </details>
+
+            <details>
+              <summary>Как оставить заявку?</summary>
+              <p>
+                напишите нам на яндекс почту или позвоните по номеру,
+                указанному в разделе «Контакты».
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="footer-column" id="support">
+        <h2>
+          <button class="footer-button" id="supportButton" aria-expanded="false">
+            Техподдержка ＋
+          </button>
+        </h2>
+
+        <div class="reveal-panel contact-links" id="supportPanel">
+          <a href="https://t.me/Leva_127">
+            Telegram: @Leva_127
+          </a>
+          <a href="mailto:support@example.com">
+            tutamail:HIKLEV@TUTAMAIL.COM
+          </a>
+        </div>
+
+        <p>Нажмите на заголовок, чтобы показать контакты поддержки.</p>
+      </section>
+
+    </div>
+
+    <p class="copyright">© 2026 Компания «Кристалл»</p>
+  </footer>
+
+  <script>
+    const faqButton = document.getElementById("faqButton");
+    const faqPanel = document.getElementById("faqPanel");
+    const supportButton = document.getElementById("supportButton");
+    const supportPanel = document.getElementById("supportPanel");
+
+    function togglePanel(button, panel, title) {
+      const isOpen = panel.classList.toggle("open");
+      button.setAttribute("aria-expanded", isOpen);
+      button.textContent = title + (isOpen ? " −" : " ＋");
+    }
+
+    faqButton.addEventListener("click", () => {
+      togglePanel(faqButton, faqPanel, "Вопросы и ответы");
+    });
+
+    supportButton.addEventListener("click", () => {
+      togglePanel(supportButton, supportPanel, "Техподдержка");
+    });
+
+    document.getElementById("faqNav").addEventListener("click", () => {
+      if (!faqPanel.classList.contains("open")) {
+        togglePanel(faqButton, faqPanel, "Вопросы и ответы");
+      }
+    });
+
+    document.getElementById("supportNav").addEventListener("click", () => {
+      if (!supportPanel.classList.contains("open")) {
+        togglePanel(supportButton, supportPanel, "Техподдержка");
+      }
+    });
+  </script>
+
+</body>
+</html>
